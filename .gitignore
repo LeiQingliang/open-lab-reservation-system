@@ -1,0 +1,107 @@
+# ============================================================
+# Open Lab Reservation System — .gitignore
+# ============================================================
+
+# --- OS metadata ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.local
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.apt_generated
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+rebel.xml
+
+# --- Agent / Config dirs ---
+.codex/
+.agents/
+.learnings/
+
+# --- Archives ---
+*.zip
+*.7z
+*.tar.gz
+*.rar
+
+# --- Deliverable documents (not source code) ---
+A 内容交付/
+lql测试相关文档/
+*.doc
+*.docx
+!3-课程设计说明书模板.docx
+!2-课程设计说明书排版格式要求.doc
+
+# Root-level generated/temporary markdown (keep README)
+/01_系统上下文分析.md
+/02_功能模块与数据库分析.md
+/03_测试需求与测试计划.md
+/04_测试用例设计.md
+/05_单元测试代码.md
+/06_白盒路径分析.md
+/07_缺陷分析与修复.md
+/08_性能测试脚本.md
+/09_测试结果汇总.md
+/10_课程设计说明书_完整扩充版.md
+/11_说明书格式与数据一致性检查.md
+/12_答辩PPT与讲稿.md
+/测试用例总表_全面扫描.md
+/管理信息系统单元测试共通点检查表_图片内容提取.txt
+/书写测试用例举例.md
+/项目启动指南.md
+/项目全面分析.md
+/qingliang_单元测试说明.md
+/T29_测试执行综合报告.md
+/T29_缺陷清单.md
+/T29_课程设计说明书_完整版.md
+/T29_课程设计说明书_第4章.md
+/T29_单元测试_ReservationServiceImplTest.java
+/T29_性能测试_JMeter.jmx
+/T29.docx
+/test_runner.sh
+
+# --- Build artifacts (back/labs/) ---
+.gradle/
+/build/
+target/
+!gradle/wrapper/gradle-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+!*/build/*.java
+!*/build/*.html
+!*/build/*.xml
+*.log
+*.xml.versionsBackup
+*.swp
+
+# --- Build artifacts (front/) ---
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+**/*.log
+package-lock.json
+yarn.lock
+
+# --- Test coverage ---
+tests/**/coverage/
+tests/e2e/reports
+selenium-debug.log
